@@ -1,3 +1,6 @@
-Welcome to the Capstone wiki!
+# Baxter Clements and Andrew Wildgust's Capstone Wiki
 
-This is the wiki for the capstone project by Andrew Wildgust and Baxter Clements.
+## Capstone Topic Ideas
+Cyber Awareness Course
+
+Raspberry Pi Keyboard Packet Sniffer
