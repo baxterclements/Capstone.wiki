@@ -1,6 +1,6 @@
 # Baxter Clements and Andrew Wildgust's Capstone Wiki
 
 ## Capstone Topic Ideas
-Cyber Awareness Course
+[Cyber Awareness Course](https://github.com/baxterclements/Capstone/wiki/Cyber-Awareness-Course)
 
 Raspberry Pi Keyboard Packet Sniffer
