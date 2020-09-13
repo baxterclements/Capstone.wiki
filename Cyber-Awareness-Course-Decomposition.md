@@ -46,7 +46,7 @@ Strength of two-factor authentication and how to use it.
 Predators on the internet.
 
 * ### Talk to expert
-* * Talk to someone who knows this type of behavior and how to teach it to kids. We want to make sure we handle this
+     Talk to someone who knows this type of behavior and how to teach it to kids. We want to make sure we handle this
 properly
 
 ### Phishing
