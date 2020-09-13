@@ -1,1 +1,1 @@
-![MindMap](https://drive.google.com/file/d/1N_estyZPguifhl1AbBDgsv6-Qv3AVEQq/view?usp=sharing)
+![MindMap](https://i.imgur.com/699BYq8.jpg)
