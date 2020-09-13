@@ -18,37 +18,36 @@ Make sure the teachers can follow along
 ### Doesn’t Become dated
 Make sure it doesn’t become outdated.
 
-Grade-Schoolers
+### Grade-Schoolers
 Make courses for kids in grade school
 
-Adults?
+### Adults?
 Maybe make Courses for adults
 
-Elderly?
+### Elderly?
 Maybe make Courses for Elderly
 
-Social Engineering
+### Social Engineering
 Topics like holding doors, plugging in unknown flash drives, etc.
 
-Passwords
+### Passwords
 creating a strong and memorable password
 
-Awareness
+### Awareness
 General awareness on the internet
 
-Two-Factor
-
+### Two-Factor
 Strength of two-factor authentication and how to use it.
 
-Online Predators
+### Online Predators
 Predators on the internet.
 
-Talk to expert
+### Talk to expert
 Talk to someone who knows this type of behavior and how to teach it to kids. We want to make sure we handle this
 properly
 
-Phishing
+### Phishing
 Topics like emails, websites, and phone calls
 
-Scammers?
+### Scammers?
 Tied to phishing
