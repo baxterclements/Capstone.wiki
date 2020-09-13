@@ -19,6 +19,7 @@ Make sure the teachers can follow along
 ### Doesn’t Become dated
 Make sure it doesn’t become outdated.
 
+## Audience
 ### Grade-Schoolers
 Make courses for kids in grade school
 
@@ -28,6 +29,7 @@ Maybe make Courses for adults
 ### Elderly?
 Maybe make Courses for Elderly
 
+## Course Content
 ### Social Engineering
 Topics like holding doors, plugging in unknown flash drives, etc.
 
@@ -43,8 +45,8 @@ Strength of two-factor authentication and how to use it.
 ### Online Predators
 Predators on the internet.
 
-### Talk to expert
-Talk to someone who knows this type of behavior and how to teach it to kids. We want to make sure we handle this
+* ### Talk to expert
+* * Talk to someone who knows this type of behavior and how to teach it to kids. We want to make sure we handle this
 properly
 
 ### Phishing
