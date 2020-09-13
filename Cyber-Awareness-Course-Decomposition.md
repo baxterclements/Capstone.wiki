@@ -1,1 +1,1 @@
-file:///D:/Stuff/mindmup.jpg
+![MindMap](https://drive.google.com/file/d/1N_estyZPguifhl1AbBDgsv6-Qv3AVEQq/view?usp=sharing)
