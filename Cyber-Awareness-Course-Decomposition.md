@@ -2,10 +2,11 @@
 
 [MindMap](https://drive.google.com/file/d/1gM-RSYXRgcWPhwGx0tuFaJ41-bPFXQ02/view?usp=sharing) 
 
-### Graphic Design
+## Graphic Design
 Design course with the audience in mind. We need to make sure that they can connect with the format they are learning
 in. Graphic Design Capstone student
 
+## Course Design
 ### Editable
 Changeable so it can be updated or changed by those who what to teach with it.
 
