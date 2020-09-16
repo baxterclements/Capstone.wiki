@@ -14,6 +14,5 @@
 | | Useful source for how to effectively make a curriculum and lesson plan |
 | [7](references#7) | “Simple Tips to Manage and Prevent Social Engineering Attacks.” HackRead, 5 May 2015, https://www.hackread.com/simple-tips-manage-prevent-social-engineering-attacks/. |
 | | Similar source also offering strong password management tips|
-| [8](references#8) | Two Factor Auth. https://twofactorauth.org. Accessed 16 Sept. 2020.
-“Two Factor Auth .” Two Factor Auth, https://twofactorauth.org/.|
+| [8](references#8) | Two Factor Auth. https://twofactorauth.org. Accessed 16 Sept. 2020. “Two Factor Auth .” Two Factor Auth, https://twofactorauth.org/.|
 | | Website that lists what big-name services do and do not support 2fa|
