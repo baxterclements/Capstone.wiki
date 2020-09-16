@@ -6,5 +6,5 @@
 | |  Source highlighting the pros and cons of 2FA (Mostly pros) |
 | [3](references#3) | Hoffman, Chris. “How to Create a Strong Password (and Remember It).” How-To Geek, https://www.howtogeek.com/195430/how-to-create-a-strong-password-and-remember-it/. Accessed 16 Sept. 2020.
 | | Presents effective strategies for good password management |
-| [4](references#4) | 
-| |
+| [4](references#4) | “How to Create a Strong Password You Actually Remember - McAfee MVISION Cloud.” Skyhigh, 8 Aug. 2015, https://www.skyhighnetworks.com/cloud-security-blog/how-to-create-a-strong-password-you-actually-remember/.|
+| | Also Presents effective strategies for good password management |
