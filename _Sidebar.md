@@ -3,5 +3,5 @@
 * [Cyber Awareness Course](https://github.com/baxterclements/Capstone/wiki/Cyber-Awareness-Course)
 * [Raspberry Pi Keyboard Packet Sniffer](https://github.com/baxterclements/Capstone/wiki/Raspberry-Pi-Keyboard-Packet-Sniffer)  
 
-## Cyber Awareness Course
+### Cyber Awareness Course
 * [References ](https://github.com/baxterclements/Capstone/wiki/References)
