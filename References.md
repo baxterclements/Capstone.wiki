@@ -10,7 +10,7 @@
 | | Also Presents effective strategies for good password management |
 | [5](references#5) | “Lesson Plan Guidelines for Student Teachers.” School of Education, 3 Aug. 2020, https://drexel.edu/soe/resources/student-teaching/advice/how-to-write-a-lesson-plan/.|
 | | A good reference for how to build a school course |
-| [6](references#6) | Riley, Susan. “How to Write a Curriculum from Start to Finish | EducationCloset.” The Institute for Arts Integration and STEAM, 1 July 2018, https://educationcloset.com/2018/07/01/how-to-write-a-curriculum-from-start-to-finish/. |
+| [6](references#6) | Riley, Susan. “How to Write a Curriculum from Start to Finish, EducationCloset.” The Institute for Arts Integration and STEAM, 1 July 2018, https://educationcloset.com/2018/07/01/how-to-write-a-curriculum-from-start-to-finish/. |
 | | Useful source for how to effectively make a curriculum and lesson plan |
 | [7](references#7) | “Simple Tips to Manage and Prevent Social Engineering Attacks.” HackRead, 5 May 2015, https://www.hackread.com/simple-tips-manage-prevent-social-engineering-attacks/. |
 | | Similar source also offering strong password management tips|
