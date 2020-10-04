@@ -1,4 +1,4 @@
-Prototype for basic password checker. This will be redone in C# in order to create a GUI. In addition to this the code will contain a basic dictionary attack checker.
+Prototype for basic password checker. This will be redone in C# in order to create a GUI. In addition to this the code will contain a basic dictionary attack checker. Below is placeholder code done in python. This should cover the basics.
 
 
 ```python
