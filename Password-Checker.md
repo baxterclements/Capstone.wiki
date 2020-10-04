@@ -62,6 +62,8 @@ namespace Password
             int number = 0;
             int upper = 0;
             int spec_char = 0;
+            int rating = 0;
+            bool dict = false;
             char[] passwd_char = passwd.ToCharArray();
             for (int i = 0; i < passwd_char.Length; i++)
             {
@@ -79,24 +81,80 @@ namespace Password
                     spec_char++;
                 }
             }
-            Console.WriteLine("Your password has");
-            Console.WriteLine(upper + " upper case letters");
-            Console.WriteLine(number + " numbers");
-            Console.WriteLine(spec_char + " special characters");
+           
+            if (upper >= 2)
+            {
+                Console.WriteLine("Your password has " +upper+" uppercase letter which is good");
+                rating++;
+            }
+            else
+            {
+                Console.WriteLine("You should consider adding more uppercase letters to your password");
+            }
 
+            if (number >= 2)
+            {
+                Console.WriteLine("Your password has " + number + " uppercase letter which is good");
+                rating++;
+            }
+            else
+            {
+                Console.WriteLine("You should consider adding more numbers to your password");
+            }
 
+            if (spec_char >=1)
+            {
+                Console.WriteLine("Your password has " + spec_char + " uppercase letter which is good");
+                rating++;
+            }
+            else
+            {
+                Console.WriteLine("You should add a special character to your password");
+            }
+
+            if (passwd.Length >= 8)
+            {
+                Console.WriteLine("Your password meets the minimum length requirement of 8");
+                rating++;
+            }
+            else
+            {
+                Console.WriteLine("Your password is too short it needs to be 8 or more characters long!");
+            }
+
+            if (rating == 4)
+            {
+                Console.WriteLine("Your password meets all of the basic requirements!");
+            }
+            else
+            {
+                Console.WriteLine("Your password does not meet all the minimum stregnth requirements");
+            }
+            Console.WriteLine("");
             Console.WriteLine("Now checking your password against a list of commonly used phrases");
 
             string line;
             StreamReader reader = File.OpenText("commonpass.txt");
             while ((line = reader.ReadLine()) != null)
             {
-                if (reader.ReadLine().ToLower() == passwd.ToLower());
+                if (reader.ReadLine().ToLower() == passwd.ToLower())
                 {
                     Console.WriteLine("Your password matches a commonly used password. Please try using something else");
+                    dict = true;
                     break;
                 }
+              
             }
+            if (!dict)
+            {
+                Console.WriteLine("Your password is unique");
+            }
+
+            if (!dict && rating == 4)
+            {
+                Console.WriteLine("Your password has passed all of the strenght tests well done!");
+            }
+
         }
     }
 }
