@@ -7,9 +7,10 @@ The course will target age groups that have just begun to use the internet while
 
 ## Project 1
 ### Milestone
-
+[Project 1](https://github.com/baxterclements/Capstone/milestone/1)
 ### Documentation
+* 
+* 
   
-
 # Topic Decomposition
 * [Cyber Awareness Course Decomposition](https://github.com/baxterclements/Capstone/wiki/Cyber-Awareness-Course-Decomposition)
