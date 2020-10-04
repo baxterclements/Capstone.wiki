@@ -1,3 +1,4 @@
+# Python Code
 Prototype for basic password checker. This will be redone in C# in order to create a GUI. In addition to this the code will contain a basic dictionary attack checker. Below is placeholder code done in python. This should cover the basics.
 
 
@@ -39,6 +40,7 @@ if number >= 2 and uppercase >=2 and spec_char >=1 and len(passwd) >= 12:
     print("Your password is great!")
 ```
 
+# C# Code
 Below here is the C# code that will be implemented into a GUI. This code is subject to change.
 
 ```C#
