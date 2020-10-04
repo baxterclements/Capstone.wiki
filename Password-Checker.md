@@ -39,5 +39,64 @@ if number >= 2 and uppercase >=2 and spec_char >=1 and len(passwd) >= 12:
     print("Your password is great!")
 ```
 
+Below here is the C# code that will be implemented into a GUI. This code is subject to change.
 
+```C#
+using System;
+using System.Globalization;
+using System.IO;
+using System.Linq;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+namespace Password
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Please input a strong made up password \n");
+            string passwd = Console.ReadLine();
+            int number = 0;
+            int upper = 0;
+            int spec_char = 0;
+            char[] passwd_char = passwd.ToCharArray();
+            for (int i = 0; i < passwd_char.Length; i++)
+            {
+                char passwd_let = passwd_char[i];
+                if (char.IsDigit(passwd_let))
+                {
+                    number++;
+                }
+                if (char.IsUpper(passwd_char[i]))
+                {
+                    upper++;
+                }
+                if (char.IsLetterOrDigit(passwd_char[i]) == false)
+                {
+                    spec_char++;
+                }
+            }
+            Console.WriteLine("Your password has");
+            Console.WriteLine(upper + " upper case letters");
+            Console.WriteLine(number + " numbers");
+            Console.WriteLine(spec_char + " special characters");
+
+
+            Console.WriteLine("Now checking your password against a list of commonly used phrases");
+
+            string line;
+            StreamReader reader = File.OpenText("commonpass.txt");
+            while ((line = reader.ReadLine()) != null)
+            {
+                if (reader.ReadLine().ToLower() == passwd.ToLower());
+                {
+                    Console.WriteLine("Your password matches a commonly used password. Please try using something else");
+                    break;
+                }
+            }
+        }
+    }
+}
+```
 
