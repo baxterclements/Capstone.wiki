@@ -128,7 +128,7 @@ namespace Password
             }
             else
             {
-                Console.WriteLine("Your password does not meet all the minimum stregnth requirements");
+                Console.WriteLine("Your password does not meet all the minimum strength requirements");
             }
             Console.WriteLine("");
             Console.WriteLine("Now checking your password against a list of commonly used phrases");
@@ -152,7 +152,7 @@ namespace Password
 
             if (!dict && rating == 4)
             {
-                Console.WriteLine("Your password has passed all of the strenght tests well done!");
+                Console.WriteLine("Your password has passed all of the strength tests well done!");
             }
 
         }
