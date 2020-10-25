@@ -10,7 +10,7 @@ The course will target age groups that have just begun to use the internet while
 * [Project 2](https://github.com/baxterclements/Capstone/wiki/Project-2)
 
 ## Global and Ethical Concerns
-* Economic Concerns
+* [Economic Concerns](https://github.com/baxterclements/Capstone/wiki/Economic-Concerns)
   
 # Topic Decomposition
 * [Cyber Awareness Course Decomposition](https://github.com/baxterclements/Capstone/wiki/Cyber-Awareness-Course-Decomposition)
