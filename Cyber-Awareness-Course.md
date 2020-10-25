@@ -8,6 +8,9 @@ The course will target age groups that have just begun to use the internet while
 ## Design Projects
 * [Project 1](https://github.com/baxterclements/Capstone/wiki/Project-1)
 * [Project 2](https://github.com/baxterclements/Capstone/wiki/Project-2)
+
+## Global and Ethical Concerns
+* Economic Concerns
   
 # Topic Decomposition
 * [Cyber Awareness Course Decomposition](https://github.com/baxterclements/Capstone/wiki/Cyber-Awareness-Course-Decomposition)
