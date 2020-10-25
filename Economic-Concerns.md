@@ -7,6 +7,7 @@ To mitigate that implication we will need to do our due diligence when researchi
 * Sources  
 The full copyright law can be found here:  
 [Copyright Act of 1976 § 101, 17 U.S.C. § 107 (2020)](https://www.copyright.gov/title17/title17.pdf)  
+
 A good document for teachers to avoid using copyrighted material can be found below.  
 
 American University. “What Faculty Need to Know About Copyright for Teaching.”  
