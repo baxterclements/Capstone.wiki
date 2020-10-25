@@ -7,3 +7,4 @@
 
 ## Cyber Awareness Course Design Projects
 * [Project 1](https://github.com/baxterclements/Capstone/wiki/Project-1)
+* [Project 2](https://github.com/baxterclements/Capstone/wiki/Project-2)
