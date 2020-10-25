@@ -1,6 +1,6 @@
 ## Legal Concerns
 ### Copyrighted Material
-* Concern
+* Concern  
 Some of the legal concerns that could be using copyrighted material in our classes. It is illegal to use data that is copy righted which means if we distribute that material for free we would be responsible. The legal penalties for copyright infringement are: Infringer pays the actual dollar amount of damages and profits. The law provides a range from $200 to $150,000 for each work infringed. Infringer pays for all attorney fees and court costs.
 * Mitigation  
 To mitigate that implication we will need to do our due diligence when researching and presenting our information to the students. We need to make sure that all of our information falls under these categories: works in the public domain, facts, works produced by the United States government, articles in journals that explicitly allow non-profit educational use without permission, works that the creator has made available through a commons or institutional repository and any other works that fall under fair use. 
