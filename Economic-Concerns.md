@@ -7,5 +7,6 @@ To mitigate that implication we will need to do our due diligence when researchi
 * Sources  
 The full copyright law can be found [here.]  
 And a good document for teachers to avoid using copyrighted material can be found below.  
-American University. “What Faculty Need to Know About Copyright for Teaching.” Find More, American University Library, 2010,  
+American University. “What Faculty Need to Know About Copyright for Teaching.”  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;American University Library, 2010,  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;https://www.american.edu/library/documents/upload/copyright_for_teaching.pdf.
