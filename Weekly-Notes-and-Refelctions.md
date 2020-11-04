@@ -9,4 +9,10 @@ I finished a worksheet that the students can fill in to allow them to learn abou
 I also outlined an activity that the students can do to create strong passwords that they can plug into the checker to see how strong they are and how to improve them.   
 
 # Week of 4 October
-I finished a basic version of the password checker. I will be rewriting it in C# in order to create a GUI. In addition to this I will add a basic dictionary attack piece as well.  
+I finished a basic version of the password checker. I will be rewriting it in C# in order to create a GUI. In addition to this, I will add a basic dictionary attack piece as well.  
+
+# Week of 26 October
+I started the lecture for social engerneering. I have information about different types of social engerneering attacks so the student can be on the look out for them. I also have information and stratigies on how they can protect themselves against social engerneering.
+
+# Week of 2 November 
+I completed the lecture and most of the activity. I am not satisfied with how the activity is right now so I will continue to work on it. 
