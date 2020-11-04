@@ -4,5 +4,5 @@ For this milestone, we will be researching and designing our social engineering 
 * [Project 2](https://github.com/baxterclements/Capstone/milestone/2)
 
 ## Documentation
-* Social Engineering Course
-* Pishing Course
+* [Social Engineering Course](https://github.com/baxterclements/Capstone/wiki/Social-Engineering-Course)
+* [Pishing Course]()
