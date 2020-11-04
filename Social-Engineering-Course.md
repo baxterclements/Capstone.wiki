@@ -1,4 +1,4 @@
-For this project, I create a course to help teachers teach their students about the dangers of social engineering. This course also teachs them how to catch a social engineering atempt and stratigies to use when online to stay away from social engineering.  
+For this project, I created a course to help teachers teach their students about the dangers of social engineering. This course also teachs them how to catch a social engineering atempt and stratigies to use when online to stay away from social engineering.  
 
 Here is a lession plan to help teach the course.   
 [Lession plan]()  
