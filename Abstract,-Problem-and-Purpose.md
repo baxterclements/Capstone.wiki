@@ -1,8 +1,8 @@
 ## Abstract  
 There is a lack of cybersecurity education in our schools. People only learn proper cybersecurity practices once they have already entered college or even the workforce. Teaching children who are in elementary school proper cybersecurity practices will allow them to develop these skills early and allow them to be safer online while they grow up. These skills will stay relevant as they continue to use the internet and allow them to bring the skills into their adult lives. This capstone will be the development of a series of courses that elementary school teachers can use to teach their classes. These courses will cover a number of topics that include phishing attacks, social engineering attacks, and the proper way to create and use passwords, etc. 
 
-## Problem Statment  
-	Currently, Cybersecurity and overall digital awareness is severely lacking in the modern world. Studies have shown that the majority of Americans do not take Cybersecurity too seriously this is despite the fact that more than 64% of Americans experienced some sort of security breach. One potential way to address this is to create an education program to teach people starting at a young age about the importance of Cybersecurity and how to stay safe.  
+## Problem Statment   
+Currently, Cybersecurity and overall digital awareness is severely lacking in the modern world. Studies have shown that the majority of Americans do not take Cybersecurity too seriously this is despite the fact that more than 64% of Americans experienced some sort of security breach. One potential way to address this is to create an education program to teach people starting at a young age about the importance of Cybersecurity and how to stay safe.  
 
 ## Purpose Statement  
 The purpose of this capstone is to utilize information relating to Cybersecurity into an awareness program for a young audience. The goal of this is to provide a basic overview of how to stay safe on the internet, techniques to keep your data safe, and how to recognize social engineering attacks. All of this information will be covered in the program Baxter and I aim to create. 
