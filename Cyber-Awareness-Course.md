@@ -6,6 +6,8 @@ The internet is growing every day. More and more people are using it to conduct 
 The course will target age groups that have just begun to use the internet while retaining the ability to educate those who are familiar with the internet as well. This course will likely target 10 - 13-year-olds as well as the elderly. The program will revolve around good password habits, how to avoid unsafe websites, recognizing and avoiding social engineering attempts, how to keep commonly used operating systems up to date, and more. This will be done through a variety of methods including but not limited to: Lesson plans for teachers, short informational videos, custom-made tools (A password strength checker for example), and more.
 
 ## [Abstract, Problem and Purpose](https://github.com/baxterclements/Capstone/wiki/Abstract,-Problem-and-Purpose)
+
+## [Background and History](https://github.com/baxterclements/Capstone/wiki/Background-and-History)
   
 ## Design Projects
 * [Project 1](https://github.com/baxterclements/Capstone/wiki/Project-1)
