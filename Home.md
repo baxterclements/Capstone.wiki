@@ -5,11 +5,11 @@
 * [Raspberry Pi Keyboard Packet Sniffer](https://github.com/baxterclements/Capstone/wiki/Raspberry-Pi-Keyboard-Packet-Sniffer)
 
 ## Who We Are
-### Baxter Clements
+### * Baxter Clements
 * [Email](baxtermotts@gmail.com)
 * [Linkedin](https://www.linkedin.com/in/baxter-clements/)
 
-### Andrew Wildgust
+### * Andrew Wildgust
 * [Email](andrew.wildgust@mymail.champlain.edu)
 * [Linkedin](https://www.linkedin.com/in/andrew-wildgust/)
 
