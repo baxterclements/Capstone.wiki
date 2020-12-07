@@ -1,1 +1,1 @@
-asd
+The only dependency we require is a club or a class to teach our course to. We are talking to teachers now about teaching a course to their kids and we do not believe there will be a cost involved. We may need to drive to a school if we are going to teach in person, but we believe with everything that is going on we will most likely teach over zoom or google meets. 
