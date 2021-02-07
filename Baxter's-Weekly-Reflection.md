@@ -1,1 +1,2 @@
-Week #2 Reflection 
+### Week #2 Reflection 
+I have finished the outline for the 2-Factor Authentication Course. This outline includes what I want to put in the lecture and how I want to organize it. It also has a start on the assignment that I want to use. I have also started to write the lecture. I didn't have any issues with this week of work. I will need to make sure that the lecture reads well enough that a teacher will be able to memorize it. This will allow the teacher to better interact with their students. 
