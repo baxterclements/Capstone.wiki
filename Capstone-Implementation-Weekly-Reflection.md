@@ -1,3 +1,3 @@
-## [Baxter's Weekly Reflection]()
+## [Baxter's Weekly Reflection](https://github.com/baxterclements/Capstone/wiki/Baxter's-Weekly-Reflection)
 
 ## [Andrew's Weekly Reflection]()
