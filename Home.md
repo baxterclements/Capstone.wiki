@@ -1,6 +1,6 @@
 # Baxter Clements and Andrew Wildgust's Capstone Wiki
 
-# [Capstone Implementation](https://github.com/baxterclements/Capstone/wiki/Capstone-Implementation)
+### [Capstone Implementation](https://github.com/baxterclements/Capstone/wiki/Capstone-Implementation)
 * [Capstone Implementation Weekly Reflection](https://github.com/baxterclements/Capstone/wiki/Capstone-Implementation-Weekly-Reflection)
 
 ### Capstone Topic Ideas
