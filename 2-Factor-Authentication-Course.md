@@ -1,1 +1,1 @@
-asd
+The lecture for the 2-Factor Authentication course is finished. It goes through the different types of 2FA as well as why it is important to use. The lecture can be found [here](https://github.com/baxterclements/Capstone/tree/master/2-Factor%20Authentication). 
