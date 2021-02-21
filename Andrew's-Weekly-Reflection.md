@@ -3,3 +3,6 @@ So far I have been having to learn alot. Game development is much more involved 
 
 ### Week #3 Reflection 
 Im working on figuring out the ins and outs of unity still. I had hoped to complete the game by today however other assignments got in the way. New plan is to get the game up and running by tuesday. I have all the design docs ready to go and should not have too much issue getting the game to work once I get into it.
+
+### Week #4 Reflection
+I am currently making some jsons to test import into the game. It should be up and running in a semi functional state by the end of today. Things keep getting delayed due to events outside of my control so I am just getting to it now. I hope to have at least a semi functioning email screen by the end of today.
