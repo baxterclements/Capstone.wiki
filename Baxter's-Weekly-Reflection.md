@@ -3,3 +3,6 @@ I have finished the outline for the 2-Factor Authentication Course. This outline
 
 ### Week #3 Reflection 
 I have finished the lecture for the 2-Factor Authentication Course. The lecture includes information on what 2-Factor Authentication is and how it works. It also documents different types of 2-Factor Authentication. I have also finished the first draft of the assignment for the students. This assignment allows the students to grasp a better understanding of 2-Factor Authentication. I had no issues with this week of work. I am actually ahead of schedule. 
+
+### Week #4 Reflection 
+I have completed the assignment for the 2-Factor Authentication Course. It allows the students to discuss 2-Factor Authentication among themselves as well as think about if they use it. It also has them do their own research into 2FA and it has them implement 2FA for one of their own accounts. There were no issues with this week. 
