@@ -6,6 +6,7 @@ Our objectives are to create a full course on 2-factor authentication as well as
 
 * Milestone and Issues
   * [Sprint 1](https://github.com/baxterclements/Capstone/milestone/3)
+  * [Kanban Board](https://github.com/baxterclements/Capstone/projects/3)
 * Documentation
   * [2FA Course Lecture](https://github.com/baxterclements/Capstone/wiki/2-Factor-Authentication-Course)
   * [2FA Course Assignment and Presentation](https://github.com/baxterclements/Capstone/wiki/2FA-Course-Assignment-and-Presentation)
