@@ -1,1 +1,3 @@
-asd
+The assignment for the 2FA course is completed. It allows the students to explore what 2FA is on their win as well as ask themselves whether or not they use 2FA. It also has them set up 2FA on one of their own accounts. The assignment can be found [here](https://github.com/baxterclements/Capstone/blob/master/2-Factor%20Authentication/2-Factor%20Authentication%20Assignment.pdf). 
+
+The presentation allows the students to have a small visual aid when the teacher is going through the lecture. It can be found in PDF form [here](https://github.com/baxterclements/Capstone/blob/master/2-Factor%20Authentication/2-Factor%20Authentication%20Presentation.pdf) and PowerPoint form [here](https://github.com/baxterclements/Capstone/blob/master/2-Factor%20Authentication/2-Factor%20Authentication%20Presentation.pptx).
