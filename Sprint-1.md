@@ -11,4 +11,4 @@ Our objectives are to create a full course on 2-factor authentication as well as
   * [2FA Course Lecture](https://github.com/baxterclements/Capstone/wiki/2-Factor-Authentication-Course)
   * [2FA Course Assignment and Presentation](https://github.com/baxterclements/Capstone/wiki/2FA-Course-Assignment-and-Presentation)
   * [Phishing Game](https://github.com/baxterclements/Capstone/wiki/Phishing-Game)
-  * [Sprint 1 Demo]()
+  * [Sprint 1 Demo](https://github.com/baxterclements/Capstone/wiki/Sprint-1-Demo)
