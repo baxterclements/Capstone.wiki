@@ -6,3 +6,6 @@ Im working on figuring out the ins and outs of unity still. I had hoped to compl
 
 ### Week #4 Reflection
 I am currently making some jsons to test import into the game. It should be up and running in a semi functional state by the end of today. Things keep getting delayed due to events outside of my control so I am just getting to it now. I hope to have at least a semi functioning email screen by the end of today.
+
+### Week #5 Reflection
+After thinking things through Greg and I decided to drop Jsons in favor of hardcoding emails into the game. As unfortunate as this was initially it means we will be able to get the game running on browsers! The added benefit of this is that I can help more with the games development. Good progress has been made on the game and we expect to get it done by Wednesday or Tuesday.
