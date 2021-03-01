@@ -6,3 +6,6 @@ I have finished the lecture for the 2-Factor Authentication Course. The lecture 
 
 ### Week #4 Reflection 
 I have completed the assignment for the 2-Factor Authentication Course. It allows the students to discuss 2-Factor Authentication among themselves as well as think about if they use it. It also has them do their own research into 2FA and it has them implement 2FA for one of their own accounts. There were no issues with this week. 
+
+### Week #5 Reflection 
+I created a PowerPoint for the lecture. This will allow the students to have a visual when listening to the teacher talk. The PowerPoint has representations of when it will look like when they are using the different types of 2FA. There were no issues with this week. 
