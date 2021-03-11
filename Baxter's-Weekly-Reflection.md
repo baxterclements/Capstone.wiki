@@ -9,3 +9,6 @@ I have completed the assignment for the 2-Factor Authentication Course. It allow
 
 ### Week #5 Reflection 
 I created a PowerPoint for the lecture. This will allow the students to have a visual when listening to the teacher talk. The PowerPoint has representations of when it will look like when they are using the different types of 2FA. There were no issues with this week. 
+
+### Week #6 Reflection
+I have outlined the PowerPoints for the passwords and phishing courses. This will allow the students to have a visual when listening to the teacher talk. They will have information so the students can learn both visually and verbally. There were no issues with this week. 
