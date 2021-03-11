@@ -9,3 +9,6 @@ I am currently making some jsons to test import into the game. It should be up a
 
 ### Week #5 Reflection
 After thinking things through Greg and I decided to drop Jsons in favor of hardcoding emails into the game. As unfortunate as this was initially it means we will be able to get the game running on browsers! The added benefit of this is that I can help more with the games development. Good progress has been made on the game and we expect to get it done by Wednesday or Tuesday.
+
+### Week #6 Reflection
+Hard coding emails seems to work well. The game is in a semi playable state but it is not to the standards I had for it as of yet. I will be working partially on the game and also on an alternative which is to make a kahoot. It seems everytime I have an idea of when the game will be up and running something either breaks or things dont work out as a result I will be avoiding putting a deadline on the game. Rather I will be working on a kahoot and learning unity when I can to help with the game.
