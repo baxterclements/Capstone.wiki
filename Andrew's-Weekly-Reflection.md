@@ -12,3 +12,6 @@ After thinking things through Greg and I decided to drop Jsons in favor of hardc
 
 ### Week #6 Reflection
 Hard coding emails seems to work well. The game is in a semi playable state but it is not to the standards I had for it as of yet. I will be working partially on the game and also on an alternative which is to make a kahoot. It seems everytime I have an idea of when the game will be up and running something either breaks or things dont work out as a result I will be avoiding putting a deadline on the game. Rather I will be working on a kahoot and learning unity when I can to help with the game.
+
+### Week #7 Reflection
+Game is pretty much dead at this point Greg and I are too busy to find a time to work on it together. As a result I will be working on migrating the Email Jsons over to a kahoot and setting up 25 or so phishing emails. Right now I am in the planning phases but will soon be looking into how to make a kahoot and such things.
