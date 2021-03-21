@@ -8,4 +8,4 @@ Our objectives are to make 2 powerpoints and start work on the phishing Kahoot.
 * Documentation
   * [Passwords Presentation](https://github.com/baxterclements/Capstone/wiki/Passwords-Presentation)
   * [Phishing Presentation](https://github.com/baxterclements/Capstone/wiki/Phishing-Presentation)
-  * [Sprint 1 Demo]()
+  * [Sprint 2 Demo](https://github.com/baxterclements/Capstone/wiki/Sprint-2-Demo)
