@@ -1,6 +1,6 @@
 # Project Plan
 For this sprint, we are going to create a course on the importance of 2-factor authentication. This course will help students to understand the importance of using 2FA when making online accounts. 
-We will also be creating a game to help students understand how to spot phishing emails. This game will be a way for students to connect better with the phish material without making them bored.  
+We will also be creating a game to help students understand how to spot phishing emails. This game will be a way for students to connect better with the phishing material without making them bored.  
 Our objectives are to create a full course on 2-factor authentication as well as create a game on phishing emails.
 
 
