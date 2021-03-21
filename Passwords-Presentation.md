@@ -1,1 +1,1 @@
-asd
+The presentation allows the students to have a small visual aid when the teacher is going through the lecture. It can be found in PDF form [here ](https://github.com/baxterclements/Capstone/blob/master/Password's%20Curriculum/Passwords%20Presentation.pdf)and PowerPoint form [here](https://github.com/baxterclements/Capstone/blob/master/Password's%20Curriculum/Passwords%20Presentation.pptx).
