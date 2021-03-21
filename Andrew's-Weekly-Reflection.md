@@ -15,3 +15,6 @@ Hard coding emails seems to work well. The game is in a semi playable state but 
 
 ### Week #7 Reflection
 Game is pretty much dead at this point Greg and I are too busy to find a time to work on it together. As a result I will be working on migrating the Email Jsons over to a kahoot and setting up 25 or so phishing emails. Right now I am in the planning phases but will soon be looking into how to make a kahoot and such things.
+
+### Week #8 Reflection
+This week was rough. I aimed to work on the kahoot this week but unfortunately my apartment flooded. The majority of my time this week has been spent working on dealing with the flood as well as doing other classwork. As a result not much progress has been made. This being said I have come up with a few idea for how to reuse some assets from the game into the kahoot. Things such as the icon files that I made and the phishing email JSONs can be reused for kahoot questions. I am still debating how I will do this either with some kind of program, or just photoshopping fake emails. That being said I plan on having at least a few of these emails in a kahoot soon likely by the end of this week. 
