@@ -13,5 +13,8 @@ I created a PowerPoint for the lecture. This will allow the students to have a v
 ### Week #6 Reflection
 I have outlined the PowerPoints for the passwords and phishing courses. This will allow the students to have a visual when listening to the teacher talk. They will have information so the students can learn both visually and verbally. There were no issues with this week. 
 
-### Week #6 Reflection
+### Week #7 Reflection
 The first drafts of the two presentations have been completed. They have enough info on them to keep the students engaged as the teacher talks about the subjects. There were no issues. 
+
+### Week #8 Reflection
+The PowerPoints are completely finished. They provide the students with a visual aid to help them better understand the information the teacher is talking about. The two powerpoints line up with the corresponding lectures so the teacher just needs to click through as they read the lecture. 
