@@ -18,3 +18,12 @@ The first drafts of the two presentations have been completed. They have enough 
 
 ### Week #8 Reflection
 The PowerPoints are completely finished. They provide the students with a visual aid to help them better understand the information the teacher is talking about. The two powerpoints line up with the corresponding lectures so the teacher just needs to click through as they read the lecture. 
+
+### Week #9 Reflection
+I started work on the Social Engineering PowerPoint and talked with my contact to try to teach a course to a group of homeschoolers. The PowerPoint is done with its first draft and will be a visual aid to the students.
+
+### Week 10 Reflection
+The PowerPoint for the Social engineering course is finished. There were no issues with it and it provides a good aid to the lecture. Next week I am going to teach the passwords course to the homeschoolers. 
+
+### Week 11 Reflectiuon 
+I taught the course and I think it went well. The students seem to like the lecture and it seemed like they learned some things. My contact liked the course and I going to have me teach the other courses for our next sprint. 
