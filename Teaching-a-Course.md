@@ -1,0 +1,1 @@
+I taught the passwords to a small group of homeschoolers. They seemed to enjoy the presentation and the lecture. It was a quick and dirty run of the course and I wasn't able to get much feedback from the students. I will be having the students fill out a google form to get feedback next time I run a course for them. 
