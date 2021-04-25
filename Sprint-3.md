@@ -6,5 +6,5 @@ Our objectives are to make a powerpoint, make the Kahoots, and teach one of our 
 * Documentation
   * [Social Engineering Presentation](https://github.com/baxterclements/Capstone/wiki/Social-Engineering-Presentation)
   * [Teaching the Course](https://github.com/baxterclements/Capstone/wiki/Teaching-a-Course)
-  * [Kahoots]()
+  * [Kahoots](https://github.com/baxterclements/Capstone/wiki/Kahoots)
   * [Sprint 3 Demo]()
