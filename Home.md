@@ -6,10 +6,6 @@
 * [Sprint 3](https://github.com/baxterclements/Capstone/wiki/Sprint-3)
 * [Capstone Implementation Weekly Reflection](https://github.com/baxterclements/Capstone/wiki/Capstone-Implementation-Weekly-Reflection)
 
-### Capstone Topic Ideas
-* [Cyber Awareness Course](https://github.com/baxterclements/Capstone/wiki/Cyber-Awareness-Course)
-* [Raspberry Pi Keyboard Packet Sniffer](https://github.com/baxterclements/Capstone/wiki/Raspberry-Pi-Keyboard-Packet-Sniffer)
-
 ## Who We Are
 ### Baxter Clements
 * [Email](baxtermotts@gmail.com)
@@ -18,6 +14,10 @@
 ### Andrew Wildgust
 * [Email](andrew.wildgust@mymail.champlain.edu)
 * [Linkedin](https://www.linkedin.com/in/andrew-wildgust/)
+
+### Capstone Topic Ideas
+* [Cyber Awareness Course](https://github.com/baxterclements/Capstone/wiki/Cyber-Awareness-Course)
+* [Raspberry Pi Keyboard Packet Sniffer](https://github.com/baxterclements/Capstone/wiki/Raspberry-Pi-Keyboard-Packet-Sniffer)
 
 ## [Cyber Awareness Course Design Projects](https://github.com/baxterclements/Capstone/wiki/Cyber-Awareness-Course)
 * [Project 1](https://github.com/baxterclements/Capstone/wiki/Project-1)
